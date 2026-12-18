@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Request Blood – Blood Donation App</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="request">
+<div class="shell"><main class="app">
+<section class="screen">
+  <div class="progress" aria-hidden="true"><span></span><span></span><span></span></div>
+
+  <div data-step="1" class="stack" style="gap:14px">
+    <h1>Required blood type</h1>
+    <p class="sub">Tap the blood type written on the hospital paper.</p>
+    <div class="type-grid" id="typeGrid"></div>
+    <button type="button" class="dont-know" id="unknownBtn"><b>I don't know the type</b><small>We'll help you find out</small></button>
+    <div class="help-box hidden" id="unknownHelp">Ask the nurse or check the lab result sheet at the hospital – the type is printed as A, B, AB or O with + or −. You can continue now and the blood bank will confirm it.</div>
+    <p class="error-msg" id="typeError" role="alert"></p>
+    <div class="actions">
+      <button class="btn btn-primary" id="next1" type="button" disabled>Next</button>
+      <a class="btn btn-ghost" href="index.html">Back</a>
+    </div>
+  </div>
+
+  <div data-step="2" class="stack hidden" style="gap:14px">
+    <h1>Request details</h1>
+    <h2 style="margin-top:0">Urgency</h2>
+    <div class="stack" id="urgencyList" role="radiogroup" aria-label="Urgency"></div>
+    <h2>Number of bags</h2>
+    <div class="stepper"><button type="button" id="plus" aria-label="Add a bag">+</button><output id="bags" aria-live="polite">1</output><button type="button" id="minus" aria-label="Remove a bag">−</button></div>
+    <h2>Donation location</h2>
+    <div class="stack" id="locList" role="radiogroup" aria-label="Donation location"></div>
+    <div class="actions">
+      <button class="btn btn-primary" id="next2" type="button">Next</button>
+      <button class="btn btn-ghost" id="back2" type="button">Back</button>
+    </div>
+  </div>
+
+  <div data-step="3" class="stack hidden" style="gap:14px">
+    <h1>Review your request</h1>
+    <div class="card"><span class="badge" id="rvType">B+</span><span class="info"><div class="title" id="rvCases">1 case</div><span class="tag today" id="rvUrg" style="margin-top:6px">Within a day</span><div class="meta hidden" id="rvTypeNote">Type to be confirmed</div></span></div>
+    <div class="card"><span class="info"><div class="title" id="rvLoc"></div><div class="meta" id="rvArea"></div></span></div>
+    <div class="card" style="display:block"><label class="field" for="phone"><span>Contact number</span></label><input id="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="01012345678"><p class="error-msg" id="phoneError" role="alert"></p></div>
+    <div class="actions">
+      <button class="btn btn-primary" id="send" type="button">Send Request</button>
+      <button class="btn btn-ghost" id="back3" type="button">Back</button>
+    </div>
+  </div>
+</section>
+</main></div>
+<script src="js/script.js"></script>
+</body>
+</html>

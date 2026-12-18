@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Account – Blood Donation App</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="account" data-tab=account>
+<div class="shell"><main class="app">
+<section class="screen">
+  <h1>My Account</h1>
+  <div class="card"><span class="info"><div class="title" id="acName" style="font-size:1.2rem"></div><div class="meta" id="acArea"></div></span><span class="badge" id="acType"></span></div>
+  <div class="card"><span class="info"><div class="title">Ready to donate</div><div class="meta" id="readyNote"></div></span><label class="switch"><input type="checkbox" id="readySwitch" aria-label="Ready to donate"><span class="track"></span></label></div>
+  <div class="card"><span class="info"><div class="title">Last donation</div><div class="meta" id="acLast"></div></span></div>
+  <button class="card link" id="fontBtn" type="button" style="width:100%;color:inherit;text-align:left" aria-label="Change font size"><span class="info"><div class="title">Font size</div><div class="meta" id="fontVal"></div></span></button>
+</section>
+<nav id="tabbar"></nav>
+</main></div>
+<script src="js/script.js"></script>
+</body>
+</html>
